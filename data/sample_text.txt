@@ -1,0 +1,10 @@
+Bonjour! Je suis un modele de langage.
+J'apprends a predire le prochain mot dans une phrase.
+Plus j'ai de donnees, mieux je performe.
+L'apprentissage automatique est fascinant.
+Les reseaux de neurones peuvent apprendre des patterns complexes.
+La tokenisation transforme le texte en nombres.
+Les embeddings capturent le sens des mots.
+L'attention permet de comprendre le contexte.
+Les transformers sont l'architecture dominante pour les LLM.
+GPT signifie Generative Pre-trained Transformer.
